@@ -1,4 +1,39 @@
-# YouTube 精选（RSS 频道，2026-12-01 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-02 12:00 UTC）
+
+## DeepMind Just Showed Us What AI Was Made For
+- 频道：Two Minute Papers｜时间：2026-12-02T09:36:15+00:00
+- 链接：https://www.youtube.com/watch?v=qDpU-JsDfz4
+- 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  📝 The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/  🙏 We would like to thank
+
+## Why Mustafa Suleyman Thinks Healthcare Is Next for AI
+- 频道：Matthew Berman｜时间：2026-12-02T00:50:11+00:00
+- 链接：https://www.youtube.com/shorts/87tHKfFoLoA
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## Kick a Hacker Off Your Network (Cisco ACL in 30 Seconds)
+- 频道：NetworkChuck｜时间：2026-12-01T23:37:34+00:00
+- 链接：https://www.youtube.com/shorts/t_d8upMZmWE
+- 简介：There's a hacker on the network, so we kicked him off with two lines of a Cisco access list.   Built in Boson NetSim.  NetSim is 25% off in Boson's Cert Before Christmas sale through Dec 11:  https://
+
+## Mustafa Suleyman Warns About the Next 6 to 18 Months of AI
+- 频道：Matthew Berman｜时间：2026-12-01T20:46:17+00:00
+- 链接：https://www.youtube.com/shorts/sEYpIkrFAUA
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## Anthropic emergency response council
+- 频道：Matthew Berman｜时间：2026-12-01T20:26:51+00:00
+- 链接：https://www.youtube.com/watch?v=ez4UG_tOltM
+- 简介：This video is sponsored by JetBrains. Try Kotlin for free: https://kotl.in/gi1697  Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 
+
+## How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero
+- 频道：Latent Space｜时间：2026-12-01T20:17:41+00:00
+- 链接：https://www.youtube.com/watch?v=RxhG9QCs7bI
+- 简介：Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.  Gemini 4 Neon launched after this conversation was recorde
+
+## Someone Broke In Overnight. Let’s Find Out Who — DAY 1 TryHackMe 2026
+- 频道：NetworkChuck｜时间：2026-12-01T15:50:02+00:00
+- 链接：https://www.youtube.com/watch?v=QabsECDD8ZM
+- 简介：Advent of Cyber 2026 is live! Join free here 👉 https://tryhackme.com/aocday1 Use code DAY1 for 30% off TryHackMe annual premium.  Someone logged into McSkidy's computer overnight, and we have to find 
 
 ## Why Mustafa Suleyman Doubts AI Is Conscious
 - 频道：Matthew Berman｜时间：2026-12-01T06:25:22+00:00
@@ -34,18 +69,3 @@
 - 频道：Matthew Berman｜时间：2026-11-30T17:36:26+00:00
 - 链接：https://www.youtube.com/shorts/Q4IuK8u0KBg
 - 简介：Explore NVIDIA RTX Spark: https://www.nvidia.com/en-us/products/rtx-spark/?ncid=so-infl-616726  I tested the Microsoft Surface Laptop Ultra with NVIDIA RTX Spark for gaming, video editing, and local A
-
-## Anthropic just triggered an EMERGENCY panel...
-- 频道：Wes Roth｜时间：2026-11-30T05:31:54+00:00
-- 链接：https://www.youtube.com/watch?v=hW-DwhEY8FA
-- 简介：An emergency panel of cryptography experts convene to "discuss Anthropic" in secret...  RELATED VIDEOS:  The AI math breakthrough week and Factoring in P rumors (HOLY S*** HOLY S*** HOLY S*** HOLY S**
-
-## ⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital
-- 频道：Latent Space｜时间：2026-11-29T20:20:59+00:00
-- 链接：https://www.youtube.com/watch?v=FE8To1gW1Jw
-- 简介：Divyansh Agrawal compiled a RISC-V CPU into Qwen.   https://x.com/divagr1925/status/2115394340357116169 https://divagr.com/blog/qwenputer  Vixhal Baraiya built a filesystem in the weights. BabyAGI cre
-
-## AI Thinks More Like You Than You Realize...
-- 频道：Matthew Berman｜时间：2026-11-29T17:56:35+00:00
-- 链接：https://www.youtube.com/shorts/wLnslF65GWU
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
