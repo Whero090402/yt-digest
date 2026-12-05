@@ -1,4 +1,34 @@
-# YouTube 精选（RSS 频道，2026-12-04 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-05 12:00 UTC）
+
+## OpenAI's denies P=BQP  claims
+- 频道：Wes Roth｜时间：2026-12-05T10:22:52+00:00
+- 链接：https://www.youtube.com/watch?v=uM1_BbokF6Y
+- 简介：Martin Shkreli just revealed that P=BQP. OpenAI denied it. NSA told OpenAI to stop crypto research.  ...what is going on?  ______________________________________________ My Links 🔗 ➡️ Twitter: https:/
+
+## 3 CCNA Questions Most People Get Wrong
+- 频道：NetworkChuck｜时间：2026-12-04T21:15:01+00:00
+- 链接：https://www.youtube.com/shorts/CQKLEqgf9GQ
+- 简介：Three CCNA questions, and most people miss at least one. How'd you do?  These came straight out of Boson ExSim-Max, and every question explains why the wrong answers are wrong.  ExSim-Max is 25% off i
+
+## Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt
+- 频道：Latent Space｜时间：2026-12-04T18:58:54+00:00
+- 链接：https://www.youtube.com/watch?v=fJ9ikum0zaA
+- 简介：Artificial Analysis rebuilt its Intelligence Index around four equally weighted areas: coding, science, knowledge work, and general capability. Evaluations with private test sets or held-out answers n
+
+## This AI Tried to Say the Letter A 100 Times
+- 频道：Matthew Berman｜时间：2026-12-04T17:51:15+00:00
+- 链接：https://www.youtube.com/shorts/7qbCM2pCfy0
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly
+- 频道：Latent Space｜时间：2026-12-04T17:34:33+00:00
+- 链接：https://www.youtube.com/watch?v=KpqDOP3YoTo
+- 简介：Ode thinks there’s room to build a trillion-dollar services business with AI. So Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that idea.  Swyx and I
+
+## I tried Amazon's new open-weight model... can it beat China?
+- 频道：Fireship｜时间：2026-12-04T16:48:06+00:00
+- 链接：https://www.youtube.com/watch?v=jB7dhzsucMs
+- 简介：Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship  Amazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model bu
 
 ## Why Bots are Hot
 - 频道：Latent Space｜时间：2026-12-04T04:28:32+00:00
@@ -19,28 +49,3 @@
 - 频道：Matthew Berman｜时间：2026-12-03T15:37:37+00:00
 - 链接：https://www.youtube.com/shorts/7M8ugrWxm2A
 - 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## Claude’s New Discovery Is Not What You Think
-- 频道：Two Minute Papers｜时间：2026-12-03T09:52:34+00:00
-- 链接：https://www.youtube.com/watch?v=rQktQuQajV0
-- 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynom
-
-## Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant
-- 频道：Latent Space｜时间：2026-12-03T02:14:34+00:00
-- 链接：https://www.youtube.com/watch?v=lOqm7UGEbwo
-- 简介：Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks 
-
-## He Egged Waymo 30 Times (And Got Away With It)
-- 频道：Matthew Berman｜时间：2026-12-03T01:29:40+00:00
-- 链接：https://www.youtube.com/shorts/BNzSfo-hEck
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## Did AI just crack the 49 year old math that secures the internet?
-- 频道：Fireship｜时间：2026-12-02T19:53:19+00:00
-- 链接：https://www.youtube.com/watch?v=_uakNjlJ718
-- 简介：See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description  The i
-
-## n8n Just Made an AI Agent (and It's Open Source)
-- 频道：NetworkChuck｜时间：2026-12-02T18:30:23+00:00
-- 链接：https://www.youtube.com/shorts/s4Fh_ETx6wE
-- 简介：n8n made an AI agent. It's called Nod: open source, it runs on your own hardware, you pick any AI model (local too), and its security defaults are some of the best I've seen.   Try it yourself: https:
