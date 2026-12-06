@@ -1,4 +1,24 @@
-# YouTube 精选（RSS 频道，2026-12-05 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-06 12:00 UTC）
+
+## Docker made a VM?? (Docker Sandboxes)
+- 频道：NetworkChuck｜时间：2026-12-05T23:16:09+00:00
+- 链接：https://www.youtube.com/watch?v=lOqIh3iZy6U
+- 简介：Try Docker Sandboxes for FREE: https://utm.io/uuMl8  Docker, the company known for containers, made a virtual machine. Docker Sandboxes gives your AI agent its own microVM with one command, and it's f
+
+## AI News: One of the Wildest Weeks of the Year
+- 频道：Matthew Berman｜时间：2026-12-05T18:34:43+00:00
+- 链接：https://www.youtube.com/watch?v=nWHyXioJVzQ
+- 简介：Get 1,000 free credits at https://firecrawl.dev/forward-future Firecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through
+
+## I Deepfaked Myself in 20 Minutes
+- 频道：NetworkChuck｜时间：2026-12-05T14:30:28+00:00
+- 链接：https://www.youtube.com/shorts/kCZQqDtu0J0
+- 简介：Wait... that’s not me.  It's a deepfake I made in about twenty minutes, and the usual tricks for spotting one don't work anymore.  Bitdefender RealCheck is a second pair of eyes: hand it a link or a v
+
+## Manus AI built a FULL game and trailer...
+- 频道：Wes Roth｜时间：2026-12-05T14:30:08+00:00
+- 链接：https://www.youtube.com/watch?v=JPbv050mJhQ
+- 简介：Try Manus 2.0 and get 1,000 free credits:  https://manus.im/redeem?c=WR32MN20  Play Guildhaven, the game I built in this video:  https://guildtown-wys27gn4.manus.game  This video is sponsored by Manus
 
 ## OpenAI's denies P=BQP  claims
 - 频道：Wes Roth｜时间：2026-12-05T10:22:52+00:00
@@ -29,23 +49,3 @@
 - 频道：Fireship｜时间：2026-12-04T16:48:06+00:00
 - 链接：https://www.youtube.com/watch?v=jB7dhzsucMs
 - 简介：Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship  Amazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model bu
-
-## Why Bots are Hot
-- 频道：Latent Space｜时间：2026-12-04T04:28:32+00:00
-- 链接：https://www.youtube.com/watch?v=wyM8cSv85hk
-- 简介：Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetin
-
-## Everything You Need to Know About the “Emergency” AI Situation
-- 频道：Matthew Berman｜时间：2026-12-04T02:28:38+00:00
-- 链接：https://www.youtube.com/watch?v=yetJtXkN96M
-- 简介：Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=matthew-berman-integration-2  Join My Newsletter
-
-## Google’s AI might change how EVERY company runs
-- 频道：Matthew Berman｜时间：2026-12-03T19:25:42+00:00
-- 链接：https://www.youtube.com/shorts/2xWJLszSXc0
-- 简介：Gemini is also available for businesses, and it can take on tasks for your team as an AI agent and I had early access. #GoogleCloudPartner  Give it one prompt and it builds its own team of AI agents t
-
-## Fans Are Trying to Port GTA 6 to PC With AI
-- 频道：Matthew Berman｜时间：2026-12-03T15:37:37+00:00
-- 链接：https://www.youtube.com/shorts/7M8ugrWxm2A
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
