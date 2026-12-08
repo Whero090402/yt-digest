@@ -1,4 +1,24 @@
-# YouTube 精选（RSS 频道，2026-12-07 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-08 12:00 UTC）
+
+## How to Build a Factory for One Patient — Fred Parietti, Multiply Labs
+- 频道：Latent Space｜时间：2026-12-07T22:57:31+00:00
+- 链接：https://www.youtube.com/watch?v=Ra9R_egIXLQ
+- 简介：“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44  A single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is fo
+
+## PHP's biggest defender just rebuilt his life's work in Rust...
+- 频道：Fireship｜时间：2026-12-07T20:21:17+00:00
+- 链接：https://www.youtube.com/watch?v=ICptdNWO4S0
+- 简介：Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013  Taylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's 
+
+## XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes
+- 频道：Matthew Berman｜时间：2026-12-07T17:22:24+00:00
+- 链接：https://www.youtube.com/shorts/No8_3LLhmrw
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## The NSA Steps In, as US Govt Grasps Seriousness of AI
+- 频道：AI Explained｜时间：2026-12-07T15:40:40+00:00
+- 链接：https://www.youtube.com/watch?v=S402tNrNeg4
+- 简介：Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to Ope
 
 ## Groktimus Tried to Buy a $90 Expansion While Playing Diablo
 - 频道：Matthew Berman｜时间：2026-12-06T17:44:08+00:00
@@ -9,23 +29,3 @@
 - 频道：Latent Space｜时间：2026-12-06T17:19:47+00:00
 - 链接：https://www.youtube.com/watch?v=w-qJVSKI0zk
 - 简介：Explore the 2026 Paper Index → https://lspapers.netlify.app/  We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models,
-
-## Docker made a VM?? (Docker Sandboxes)
-- 频道：NetworkChuck｜时间：2026-12-05T23:16:09+00:00
-- 链接：https://www.youtube.com/watch?v=lOqIh3iZy6U
-- 简介：Try Docker Sandboxes for FREE: https://utm.io/uuMl8  Docker, the company known for containers, made a virtual machine. Docker Sandboxes gives your AI agent its own microVM with one command, and it's f
-
-## AI News: One of the Wildest Weeks of the Year
-- 频道：Matthew Berman｜时间：2026-12-05T18:34:43+00:00
-- 链接：https://www.youtube.com/watch?v=nWHyXioJVzQ
-- 简介：Get 1,000 free credits at https://firecrawl.dev/forward-future Firecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through
-
-## I Deepfaked Myself in 20 Minutes
-- 频道：NetworkChuck｜时间：2026-12-05T14:30:28+00:00
-- 链接：https://www.youtube.com/shorts/kCZQqDtu0J0
-- 简介：Wait... that’s not me.  It's a deepfake I made in about twenty minutes, and the usual tricks for spotting one don't work anymore.  Bitdefender RealCheck is a second pair of eyes: hand it a link or a v
-
-## Manus AI built a FULL game and trailer...
-- 频道：Wes Roth｜时间：2026-12-05T14:30:08+00:00
-- 链接：https://www.youtube.com/watch?v=JPbv050mJhQ
-- 简介：Try Manus 2.0 and get 1,000 free credits:  https://manus.im/redeem?c=WR32MN20  Play Guildhaven, the game I built in this video:  https://guildtown-wys27gn4.manus.game  This video is sponsored by Manus
