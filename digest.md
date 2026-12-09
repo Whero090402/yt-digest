@@ -1,4 +1,29 @@
-# YouTube 精选（RSS 频道，2026-12-08 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-09 12:00 UTC）
+
+## So AI just BROKE Video Editing... Let's talk about it.
+- 频道：Matthew Berman｜时间：2026-12-09T04:33:20+00:00
+- 链接：https://www.youtube.com/watch?v=FKAAgghZliI
+- 简介：Try Lovable here: https://link.lovable.dev/NRiF9i3 Get $5 off any plan with code INFL-MATT-UNS2 This video is sponsored by Lovable.  Try Scarlet, our free, open-source AI video editor: https://github.
+
+## AI JUST broke reality...
+- 频道：Wes Roth｜时间：2026-12-09T01:22:46+00:00
+- 链接：https://www.youtube.com/watch?v=u-T9f3k7xoI
+- 简介：What if everything we think of as numbers, from geometry and algebra to prime numbers and cryptography, are just shadows of a deeper mathematical object we never knew existed? We break down Anthropic 
+
+## I SOLVED AI Video Editing
+- 频道：Matthew Berman｜时间：2026-12-08T16:32:04+00:00
+- 链接：https://www.youtube.com/shorts/gv5jE511B9o
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify
+- 频道：Latent Space｜时间：2026-12-08T16:00:27+00:00
+- 链接：https://www.youtube.com/watch?v=RgKcyG61-3Y
+- 简介：Apify paid developers over $2 million in October, four times what it paid a year earlier. What are people buying? Often it’s a small piece of software that does one job, like pulling event listings fr
+
+## This Free AI Just Made AI Subscriptions Look Ridiculous
+- 频道：Two Minute Papers｜时间：2026-12-08T14:23:44+00:00
+- 链接：https://www.youtube.com/watch?v=9cAkSBXcPUk
+- 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B  Sources: https://x.com/jurlycat/status/2
 
 ## How to Build a Factory for One Patient — Fred Parietti, Multiply Labs
 - 频道：Latent Space｜时间：2026-12-07T22:57:31+00:00
@@ -19,13 +44,3 @@
 - 频道：AI Explained｜时间：2026-12-07T15:40:40+00:00
 - 链接：https://www.youtube.com/watch?v=S402tNrNeg4
 - 简介：Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to Ope
-
-## Groktimus Tried to Buy a $90 Expansion While Playing Diablo
-- 频道：Matthew Berman｜时间：2026-12-06T17:44:08+00:00
-- 链接：https://www.youtube.com/shorts/9HhUKEDurlc
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
-- 频道：Latent Space｜时间：2026-12-06T17:19:47+00:00
-- 链接：https://www.youtube.com/watch?v=w-qJVSKI0zk
-- 简介：Explore the 2026 Paper Index → https://lspapers.netlify.app/  We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models,
