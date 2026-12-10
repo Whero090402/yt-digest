@@ -1,4 +1,19 @@
-# YouTube 精选（RSS 频道，2026-12-09 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-10 12:00 UTC）
+
+## NVIDIA's AI Just Made Game Physics Insanely Fast
+- 频道：Two Minute Papers｜时间：2026-12-10T09:22:15+00:00
+- 链接：https://www.youtube.com/watch?v=BsfkD3cw1fU
+- 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen  We
+
+## Why Claude's Creators Deleted their Agent Instructions
+- 频道：Matthew Berman｜时间：2026-12-10T04:09:24+00:00
+- 链接：https://www.youtube.com/watch?v=wxKtyHbCT1w
+- 简介：Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=integration&utm_campaign=grok-bot&utm_content=matthew-berman This video is sponsored by Grok Bot.  Try Scarlet, our free, open-source 
+
+## Anthropic's mathematician is hiding his work from OpenAI...
+- 频道：Fireship｜时间：2026-12-09T22:22:11+00:00
+- 链接：https://www.youtube.com/watch?v=UiZvk0CbId4
+- 简介：Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2  Anthropic ma
 
 ## So AI just BROKE Video Editing... Let's talk about it.
 - 频道：Matthew Berman｜时间：2026-12-09T04:33:20+00:00
@@ -24,23 +39,3 @@
 - 频道：Two Minute Papers｜时间：2026-12-08T14:23:44+00:00
 - 链接：https://www.youtube.com/watch?v=9cAkSBXcPUk
 - 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B  Sources: https://x.com/jurlycat/status/2
-
-## How to Build a Factory for One Patient — Fred Parietti, Multiply Labs
-- 频道：Latent Space｜时间：2026-12-07T22:57:31+00:00
-- 链接：https://www.youtube.com/watch?v=Ra9R_egIXLQ
-- 简介：“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44  A single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is fo
-
-## PHP's biggest defender just rebuilt his life's work in Rust...
-- 频道：Fireship｜时间：2026-12-07T20:21:17+00:00
-- 链接：https://www.youtube.com/watch?v=ICptdNWO4S0
-- 简介：Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013  Taylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's 
-
-## XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes
-- 频道：Matthew Berman｜时间：2026-12-07T17:22:24+00:00
-- 链接：https://www.youtube.com/shorts/No8_3LLhmrw
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## The NSA Steps In, as US Govt Grasps Seriousness of AI
-- 频道：AI Explained｜时间：2026-12-07T15:40:40+00:00
-- 链接：https://www.youtube.com/watch?v=S402tNrNeg4
-- 简介：Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to Ope
