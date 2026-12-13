@@ -1,4 +1,19 @@
-# YouTube 精选（RSS 频道，2026-12-12 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-13 12:00 UTC）
+
+## I Made These Games With OpenAI’s New Model
+- 频道：Matthew Berman｜时间：2026-12-12T17:47:17+00:00
+- 链接：https://www.youtube.com/shorts/FojluAGKOqU
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## The End of Blender
+- 频道：Matthew Berman｜时间：2026-12-12T14:52:40+00:00
+- 链接：https://www.youtube.com/shorts/NoVkKb_01b0
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## Do You Know What AI Is Running in Your Company Right Now?
+- 频道：NetworkChuck｜时间：2026-12-12T13:45:17+00:00
+- 链接：https://www.youtube.com/shorts/c0Q4TW7bVcY
+- 简介：Bob works in marketing. He just connected Claude Code to the HR database. He's not a bad guy, he's just exploring, and whatever Bob can get into, his AI agents can too.   Sound familiar?  Do you know 
 
 ## OpenAI's first "PERSISTENT" model is here...
 - 频道：Wes Roth｜时间：2026-12-12T00:49:58+00:00
@@ -24,13 +39,3 @@
 - 频道：Matthew Berman｜时间：2026-12-11T17:46:37+00:00
 - 链接：https://www.youtube.com/shorts/xl86mSx2A5c
 - 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## Inside Lovable: Engineering the $13B Vibe Coding Machine
-- 频道：Latent Space｜时间：2026-12-10T21:50:44+00:00
-- 链接：https://www.youtube.com/watch?v=BSh9_j5MtOA
-- 简介：If 100 coding agents try to build the same app, how do you pick a winner? A compiler can tell you which versions build. Which one gets a paying customer?  Lovable cofounder and CTO Fabian Hedin joins 
-
-## These AI vision models run on your phone
-- 频道：Matthew Berman｜时间：2026-12-10T21:40:19+00:00
-- 链接：https://www.youtube.com/shorts/TGgGQ3T8jiI
-- 简介：Get both VisionPsy2 models on Hugging Face: https://tinyurl.com/5hyt9pjn Sponsored by QVAC.  Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matt
