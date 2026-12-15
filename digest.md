@@ -1,4 +1,24 @@
-# YouTube 精选（RSS 频道，2026-12-14 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-15 12:00 UTC）
+
+## What xQc Gets Right About AI
+- 频道：Matthew Berman｜时间：2026-12-15T06:37:02+00:00
+- 链接：https://www.youtube.com/watch?v=I_DQY3v5Hfo
+- 简介：Get 1,000 free credits from today’s sponsor, Firecrawl 👉 https://firecrawl.dev/ff The code FORWARDFUTURE is applied automatically when you sign up through that link.  xQc is building his own games wit
+
+## Is Claude Sabotaging Your Work?
+- 频道：Matthew Berman｜时间：2026-12-14T22:25:48+00:00
+- 链接：https://www.youtube.com/shorts/4Zr0Y6hK1TQ
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## What Is an AI Token?
+- 频道：Matthew Berman｜时间：2026-12-14T20:31:28+00:00
+- 链接：https://www.youtube.com/shorts/S4__F57bbEg
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## OpenAI just crashed Anthropic's trillion-dollar party...
+- 频道：Fireship｜时间：2026-12-14T17:44:23+00:00
+- 链接：https://www.youtube.com/watch?v=kQf7sUyjQ_o
+- 简介：Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp  OpenAI just dropped GPT-6.3 Astra 24
 
 ## DeepMind's AI Is Doing What I Always Hoped AI Would Do
 - 频道：Two Minute Papers｜时间：2026-12-14T08:23:10+00:00
@@ -19,18 +39,3 @@
 - 频道：Matthew Berman｜时间：2026-12-13T18:36:32+00:00
 - 链接：https://www.youtube.com/shorts/l0fjieerBMM
 - 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## I Made These Games With OpenAI’s New Model
-- 频道：Matthew Berman｜时间：2026-12-12T17:47:17+00:00
-- 链接：https://www.youtube.com/shorts/FojluAGKOqU
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## The End of Blender
-- 频道：Matthew Berman｜时间：2026-12-12T14:52:40+00:00
-- 链接：https://www.youtube.com/shorts/NoVkKb_01b0
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## Do You Know What AI Is Running in Your Company Right Now?
-- 频道：NetworkChuck｜时间：2026-12-12T13:45:17+00:00
-- 链接：https://www.youtube.com/shorts/c0Q4TW7bVcY
-- 简介：Bob works in marketing. He just connected Claude Code to the HR database. He's not a bad guy, he's just exploring, and whatever Bob can get into, his AI agents can too.   Sound familiar?  Do you know 
