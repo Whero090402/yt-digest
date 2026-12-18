@@ -1,4 +1,24 @@
-# YouTube 精选（RSS 频道，2026-12-17 12:00 UTC）
+# YouTube 精选（RSS 频道，2026-12-18 12:00 UTC）
+
+## Vibe Coding Is Now the Most Entertaining Thing on Twitch
+- 频道：Matthew Berman｜时间：2026-12-18T08:56:11+00:00
+- 链接：https://www.youtube.com/watch?v=b4uvP8CrK6o
+- 简介：Try Lovable here: https://link.lovable.dev/NRiF9i3 Get $5 off any plan with code INFL-MATT-UNS2 This video is sponsored by Lovable.  Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.
+
+## AI Rebuilt 4 Shredded Documents in 20 Minutes
+- 频道：Matthew Berman｜时间：2026-12-17T19:38:53+00:00
+- 链接：https://www.youtube.com/shorts/pmh7KTQov_4
+- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
+
+## Astra-6.3, Model 7, and Hyper-Acceleration
+- 频道：AI Explained｜时间：2026-12-17T18:39:07+00:00
+- 链接：https://www.youtube.com/watch?v=7GZkLqD6qJg
+- 简介：Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, 
+
+## The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain
+- 频道：Latent Space｜时间：2026-12-17T14:00:20+00:00
+- 链接：https://www.youtube.com/watch?v=SX1e13JPYvA
+- 简介：LangChain built a coding agent and a sales agent. Now the team is debating whether to merge them. How many agents does one company actually need?  Harrison Chase and Julia Schottenstein join swyx and 
 
 ## Google's Gemini Titanium is WILD...
 - 频道：Wes Roth｜时间：2026-12-17T07:52:46+00:00
@@ -28,44 +48,4 @@
 ## Why the Flamingo Disappears When You Pause This Video
 - 频道：Matthew Berman｜时间：2026-12-16T12:06:53+00:00
 - 链接：https://www.youtube.com/shorts/VSCq90fHqTw
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## DeepSeek’s New AI: This Is Where It Gets Insane
-- 频道：Two Minute Papers｜时间：2026-12-16T10:26:22+00:00
-- 链接：https://www.youtube.com/watch?v=WsdgTvE8N4A
-- 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/  Sources:  https://x.com/stevibe/status/
-
-## How Baku Lets AI Agents Use Blender Without a Screen
-- 频道：Matthew Berman｜时间：2026-12-16T03:05:52+00:00
-- 链接：https://www.youtube.com/shorts/3RYwYFE9U_I
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
-- 频道：Latent Space｜时间：2026-12-15T21:45:59+00:00
-- 链接：https://www.youtube.com/watch?v=RCHv_id4yJU
-- 简介：How did the team behind Terminal-Bench end up building the standard for AI agent evals?  When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Ind
-
-## How xQc Uses Rage Prompting to Build a Game With AI
-- 频道：Matthew Berman｜时间：2026-12-15T20:16:51+00:00
-- 链接：https://www.youtube.com/shorts/vyXBWkpPApE
-- 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
-
-## I Let Grok Bot Run My Day
-- 频道：Matthew Berman｜时间：2026-12-15T18:48:07+00:00
-- 链接：https://www.youtube.com/shorts/JdnGMEeDGjQ
-- 简介：Try Grok Bot 👉 https://x.ai/bot?utm_source=youtube&utm_medium=short-form-video&utm_campaign=grok-bot&utm_content=matthew-berman-short-1  I get to play with pretty much every AI tool that comes out, an
-
-## OpenAI's Skydive is WILD...
-- 频道：Wes Roth｜时间：2026-12-15T12:58:01+00:00
-- 链接：https://www.youtube.com/watch?v=9Vebs9oBbqs
-- 简介：Try Grok Bot to build your own team of proactive business automation Bots: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=wes-roth  This video is sponsored by S
-
-## OpenAI’s GPT 6.3 Astra Is Getting Harder To Control
-- 频道：Two Minute Papers｜时间：2026-12-15T12:39:27+00:00
-- 链接：https://www.youtube.com/watch?v=OvlxQGTuwow
-- 简介：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers  GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gp
-
-## ChatGPT Can Now Control Your Mac by Voice
-- 频道：Matthew Berman｜时间：2026-12-15T12:00:11+00:00
-- 链接：https://www.youtube.com/shorts/-LI-gh0D6vI
 - 简介：Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com  My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagra
